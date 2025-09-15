@@ -1,0 +1,48 @@
+.navbar {
+display: flex;
+justify-content: space-between;
+align-items: center;
+padding: 24px 24px;
+padding-top: 12px;
+background-color: #000203;
+color: white;
+}
+
+.navbar .logo {
+display: flex;
+flex-direction: column;
+font-size: 23px;
+font-weight: bold;
+text-align: center;
+}
+
+.menu {
+list-style: none;
+display: flex;
+gap: 16px;
+margin: 0;
+padding: 0;
+}
+
+.menu li a {
+position: relative;
+transition: color 0.3s ease;
+color: white;
+text-decoration: none;
+font-weight: 500;
+font-size: large;
+background: linear-gradient(135deg, #0b57c9, #270d5a, #000000);
+}
+
+.menu li a:hover{
+text-decoration: underline;
+background-color: #0D6EFD;
+background: #0D6EFD; /* azul tecnológico */
+transition: width 0.3s ease;
+border-radius: 05px;
+padding-bottom: 10px;
+padding-top: 10px;
+padding-right: 10px;
+padding-left: 10px;
+text-decoration: none;
+}
